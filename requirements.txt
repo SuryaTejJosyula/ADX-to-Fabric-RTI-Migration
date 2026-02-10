@@ -1,0 +1,14 @@
+azure-identity>=1.14.0
+azure-kusto-data>=6.0.0
+azure-kusto-ingest>=6.0.0
+azure-storage-blob>=12.18.0
+python-dotenv>=1.0.0
+requests>=2.32.0
+pandas>=2.0.0
+pydantic>=2.5.0
+pyyaml>=6.0
+tqdm>=4.66.0
+colorama>=0.4.6
+
+# Optional: For creating standalone executables
+# pyinstaller>=6.0.0

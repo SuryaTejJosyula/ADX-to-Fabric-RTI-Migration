@@ -1,0 +1,125 @@
+2026-02-10 22:40:42 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 22:40:42 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 22:40:42 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 22:40:42 - __main__ - [31mERROR[0m - main:165 - Unexpected error: ADX_CLUSTER_URI environment variable is required
+2026-02-10 22:40:42 - __main__ - [31mERROR[0m - main:166 - Full traceback:
+Traceback (most recent call last):
+  File "C:\Users\sujosyul\Documents\vscode repos\Migration\main.py", line 93, in main
+    config = load_config()
+             ^^^^^^^^^^^^^
+  File "C:\Users\sujosyul\Documents\vscode repos\Migration\src\utils\config.py", line 104, in load_config
+    config.validate()
+  File "C:\Users\sujosyul\Documents\vscode repos\Migration\src\utils\config.py", line 97, in validate
+    self.adx.validate()
+  File "C:\Users\sujosyul\Documents\vscode repos\Migration\src\utils\config.py", line 26, in validate
+    raise ValueError("ADX_CLUSTER_URI environment variable is required")
+ValueError: ADX_CLUSTER_URI environment variable is required
+2026-02-10 22:42:20 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 22:42:20 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 22:42:20 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 22:42:20 - __main__ - [32mINFO[0m - main:98 - DRY RUN MODE ENABLED - No changes will be made
+2026-02-10 22:42:20 - __main__ - [32mINFO[0m - main:123 - ======================================================================
+2026-02-10 22:42:20 - __main__ - [32mINFO[0m - main:124 - MIGRATION SUMMARY
+2026-02-10 22:42:20 - __main__ - [32mINFO[0m - main:125 - ======================================================================
+2026-02-10 22:42:20 - __main__ - [31mERROR[0m - main:128 - Migration failed: Failed to initialize Kusto client: Should not be empty
+2026-02-10 22:43:54 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 22:43:54 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 22:43:54 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 22:43:54 - __main__ - [32mINFO[0m - main:98 - DRY RUN MODE ENABLED - No changes will be made
+2026-02-10 22:43:54 - __main__ - [32mINFO[0m - main:123 - ======================================================================
+2026-02-10 22:43:54 - __main__ - [32mINFO[0m - main:124 - MIGRATION SUMMARY
+2026-02-10 22:43:54 - __main__ - [32mINFO[0m - main:125 - ======================================================================
+2026-02-10 22:43:54 - __main__ - [32mINFO[0m - main:149 - Streaming migration results:
+2026-02-10 22:43:54 - __main__ - [32mINFO[0m - main:155 - Migration completed in 0.01 seconds
+2026-02-10 22:43:54 - __main__ - [32mINFO[0m - main:156 - ======================================================================
+2026-02-10 22:49:08 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 22:49:08 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 22:49:08 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 22:49:08 - __main__ - [32mINFO[0m - main:98 - DRY RUN MODE ENABLED - No changes will be made
+2026-02-10 22:49:08 - __main__ - [32mINFO[0m - main:123 - ======================================================================
+2026-02-10 22:49:08 - __main__ - [32mINFO[0m - main:124 - MIGRATION SUMMARY
+2026-02-10 22:49:08 - __main__ - [32mINFO[0m - main:125 - ======================================================================
+2026-02-10 22:49:08 - __main__ - [32mINFO[0m - main:149 - Streaming migration results:
+2026-02-10 22:49:08 - __main__ - [32mINFO[0m - main:155 - Migration completed in 0.01 seconds
+2026-02-10 22:49:08 - __main__ - [32mINFO[0m - main:156 - ======================================================================
+2026-02-10 22:51:10 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 22:51:10 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 22:51:10 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 22:51:10 - __main__ - [32mINFO[0m - main:98 - DRY RUN MODE ENABLED - No changes will be made
+2026-02-10 22:54:26 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 22:54:26 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 22:54:26 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 22:54:26 - __main__ - [32mINFO[0m - main:98 - DRY RUN MODE ENABLED - No changes will be made
+2026-02-10 22:54:34 - __main__ - [32mINFO[0m - main:123 - ======================================================================
+2026-02-10 22:54:34 - __main__ - [32mINFO[0m - main:124 - MIGRATION SUMMARY
+2026-02-10 22:54:34 - __main__ - [32mINFO[0m - main:125 - ======================================================================
+2026-02-10 22:54:34 - __main__ - [32mINFO[0m - main:149 - Streaming migration results:
+2026-02-10 22:54:34 - __main__ - [32mINFO[0m - main:155 - Migration completed in 8.09 seconds
+2026-02-10 22:54:34 - __main__ - [32mINFO[0m - main:156 - ======================================================================
+2026-02-10 22:56:00 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 22:56:00 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 22:56:00 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 22:56:00 - __main__ - [32mINFO[0m - main:98 - DRY RUN MODE ENABLED - No changes will be made
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:123 - ======================================================================
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:124 - MIGRATION SUMMARY
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:125 - ======================================================================
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:135 - Metadata migration results:
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:140 -   tables: 0/0 successful
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:140 -   functions: 0/0 successful
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:140 -   materialized_views: 0/0 successful
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:140 -   retention_policies: 0/0 successful
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:140 -   caching_policies: 0/0 successful
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:143 - Data migration results:
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:149 - Streaming migration results:
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:155 - Migration completed in 9.68 seconds
+2026-02-10 22:56:10 - __main__ - [32mINFO[0m - main:156 - ======================================================================
+2026-02-10 22:59:00 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 22:59:00 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 22:59:00 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 22:59:00 - __main__ - [32mINFO[0m - main:98 - DRY RUN MODE ENABLED - No changes will be made
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:123 - ======================================================================
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:124 - MIGRATION SUMMARY
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:125 - ======================================================================
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:135 - Metadata migration results:
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:140 -   tables: 0/0 successful
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:140 -   functions: 0/0 successful
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:140 -   materialized_views: 0/0 successful
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:140 -   retention_policies: 0/0 successful
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:140 -   caching_policies: 0/0 successful
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:143 - Data migration results:
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:149 - Streaming migration results:
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:155 - Migration completed in 9.93 seconds
+2026-02-10 22:59:10 - __main__ - [32mINFO[0m - main:156 - ======================================================================
+2026-02-10 23:00:56 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 23:00:56 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 23:00:56 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 23:00:56 - __main__ - [32mINFO[0m - main:98 - DRY RUN MODE ENABLED - No changes will be made
+2026-02-10 23:03:33 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 23:03:33 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 23:03:33 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 23:03:33 - __main__ - [32mINFO[0m - main:98 - DRY RUN MODE ENABLED - No changes will be made
+2026-02-10 23:07:22 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 23:07:22 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 23:07:22 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 23:12:55 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 23:12:55 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 23:12:55 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 23:18:38 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 23:18:38 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 23:18:38 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 23:18:38 - __main__ - [32mINFO[0m - main:98 - DRY RUN MODE ENABLED - No changes will be made
+2026-02-10 23:23:02 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 23:23:02 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 23:23:02 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 23:27:48 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 23:27:48 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 23:27:48 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 23:36:01 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 23:36:01 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 23:36:01 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 23:40:56 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 23:40:56 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 23:40:56 - __main__ - [32mINFO[0m - main:90 - ======================================================================
+2026-02-10 23:49:39 - __main__ - [32mINFO[0m - main:88 - ======================================================================
+2026-02-10 23:49:39 - __main__ - [32mINFO[0m - main:89 - ADX to Fabric Eventhouse Migration Tool
+2026-02-10 23:49:39 - __main__ - [32mINFO[0m - main:90 - ======================================================================
